@@ -1,0 +1,1 @@
+enum SeoValidationSeverity { warning, error }
